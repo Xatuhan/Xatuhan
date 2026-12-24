@@ -88,4 +88,3 @@ Burp Suite · sqlmap · Gobuster · Kali Linux · Wireshark · Nmap
 
 ---
 
-> *“Building projects is the fastest way to learn real engineering.”*
